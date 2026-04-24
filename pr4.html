@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приют Мурринск</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <a href="pr3.html" class="header__logo">
+                <img src="jupa.jpeg" alt="Приют Мурринск" class="logo-img">
+                <span class="logo-text"></span>
+            </a>
+            
+            <button class="header__burger" id="burgerBtn">
+                <span></span><span></span><span></span>
+            </button>
+            
+            <nav class="header__nav" id="navMenu">
+                <a href="#about" class="nav__link">О нас</a>
+                <a href="#pets" class="nav__link">Питомцы</a>
+                <a href="#reviews" class="nav__link">Отзывы</a>
+                <a href="#contact" class="nav__link">Контакты</a>
+                <a href="pr3.html" class="nav__link nav__link--highlight">Норильские коты</a>
+                <a href="devilery.html" class="nav__link">Услуги и цены</a>
+            </nav>
+            
+            <a href="#contact" class="header__btn">Забрать кота</a>
+        </div>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content content">
+            <h1 class="hero__title">ПРИЮТ <span>МУРРИНСК</span></h1>
+            <p class="hero__subtitle">Каждый кот заслуживает дом и вкусняхи</p>
+            <div class="hero__stats">
+                <div class="stat"><span class="stat__number">127</span><span class="stat__label">найдено домов</span></div>
+                <div class="stat"><span class="stat__number">34</span><span class="stat__label">сейчас ждут</span></div>
+                <div class="stat"><span class="stat__number">666 лет</span><span class="stat__label">помогаем</span></div>
+            </div>
+            <a href="#pets" class="hero__btn">Выбрать котика →</a>
+        </div>
+    </section>
+
+    <section id="about" class="features">
+        <div class="container">
+            <h2 class="section-title">Почему <span>мы</span>?</h2>
+            <div class="features__grid content">
+                <div class="feature__card">
+                    <div class="feature__icon"></div>
+                    <h3>Домашний уют</h3>
+                    <p>Коты живут в домашних условиях, а не в клетках</p>
+                </div>
+                <div class="feature__card">
+                    <div class="feature__icon"></div>
+                    <h3>Полное здоровье</h3>
+                    <p>Все привиты, стерилизованы, с ветпаспортом</p>
+                </div>
+                <div class="feature__card">
+                    <div class="feature__icon"></div>
+                    <h3>Подбор под вас</h3>
+                    <p>Поможем выбрать характер идеально подходящий</p>
+                </div>
+                <div class="feature__card">
+                    <div class="feature__icon"></div>
+                    <h3>Подарок хозяину</h3>
+                    <p>Лежанка, миски и корм на первый месяц</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pets" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Наши <span>котики</span></h2>
+            <p class="section-subtitle">Каждый из них ждёт именно тебя</p>
+            
+            <div class="gallery__grid content">
+                <div class="gallery__item">
+                    <img src="KITAY.jpeg" alt="Британец короткошерстный">
+                    <div class="gallery__overlay">
+                        <h3>Злодей Британец</h3>
+                        <p>3 месяца • игривый</p>
+                        <span class="gallery__price">3000₽</span>
+                        <button class="gallery__btn" data-cat="Британец короткошерстный">Хочу!</button>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <img src="YELLO.jpeg" alt="YELLO">
+                    <div class="gallery__overlay">
+                        <h3>YELLO</h3>
+                        <p>5 месяцев • ласковый</p>
+                        <span class="gallery__price">3500₽</span>
+                        <button class="gallery__btn" data-cat="YELLO">Хочу!</button>
+                    </div>
+                </div>
+                <div class="gallery__item">
+                    <img src="PUFIK.jpeg" alt="PUFIK">
+                    <div class="gallery__overlay">
+                        <h3>PUFIK</h3>
+                        <p>1 год • умный</p>
+                        <span class="gallery__price">2500₽</span>
+                        <button class="gallery__btn" data-cat="PUFIK">Хочу!</button>
+                    </div>
+                </div>
+                <div class="gallery__item gallery__item--more">
+                    <a href="pr3.html" class="more-link-block">
+                        <span></span>
+                        <p>Смотреть всех<br>норкотиков</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Что говорят <span>наши покупатели</span></h2>
+            <div class="testimonials__slider content">
+                <div class="testimonials__track" id="reviewsTrack">
+                    <div class="testimonial__card">
+                        <div class="testimonial__avatar"></div>
+                        <h4>Дмитрий Кружков</h4>
+                        <div class="rating">★★★★★</div>
+                        <blockquote>"Забрал Злодея британца домой. Котик сразу освоился и сказал ночью что мне никто не поверит, очень благодарен приюту!"</blockquote>
+                    </div>
+                    <div class="testimonial__card">
+                        <div class="testimonial__avatar"></div>
+                        <h4>Ремонт стиралок Уфа</h4>
+                        <div class="rating">★★★★★</div>
+                        <blockquote>"Yello, очень грустный кот."</blockquote>
+                    </div>
+                    <div class="testimonial__card">
+                        <div class="testimonial__avatar"></div>
+                        <h4>Тимофей Каз</h4>
+                        <div class="rating">★★★★★</div>
+                        <blockquote>"PUFIK стал пофигистом. Умный, воспитанный кот."</blockquote>
+                    </div>
+                </div>
+                <button class="slider__btn prev" id="prevBtn">‹</button>
+                <button class="slider__btn next" id="nextBtn">›</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact__card">
+                <h2 class="contact__title">ГОТОВ ЗАБРАТЬ КОТА?</h2>
+                <div class="contact__phone">
+                    <span class="phone__icon"></span>
+                    <a href="tel:+79991234567" class="phone__number">+7 (666) 666-66-66</a>
+                </div>
+                <p class="contact__or">или оставь заявку — мы перезвоним сами</p>
+                
+                <form action="answer.html" method="get" class="contact__form" id="contactForm">
+                    <div class="form__contact">
+                        <input type="text" name="user-name" id="user-name" placeholder="Ваше имя" required>
+                        <input type="tel" name="tel-number" id="tel-number" placeholder="Номер телефона" title="например, 89041041706" required>
+                    </div>
+
+                    <div class="form__download">
+                        <span>ЕСТЬ ФОТО ПРИМЕРА?</span>
+                        <label for="download">ЗАГРУЖАЙ ЗДЕСЬ</label>
+                        <input type="file" id="download" name="download" accept=".png, .jpg, .jpeg">
+                    </div>
+
+                    <div class="form__submit">
+                        <div class="checkbox-wrapper">
+                            <input type="checkbox" name="personal" id="personal" required>
+                            <label for="personal">Я СОГЛАСЕН НА ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ</label>
+                        </div>
+                        <input type="submit" value="ПООБЩАТЬСЯ">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Мы на <span>карте</span></h2>
+            <div class="map__wrapper">
+                <div class="map__address">
+                    <span class="address__icon">📍</span>
+                    Мурино, ул. Ереси. дом 67.
+                </div>
+                <div class="map__frame">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10057.933602460795!2d30.429361736870895!3d60.047770995696624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4697cccc4e9d14e1%3A0x82b719baf6106524!2z0JzRg9GA0LjQvdC-LCDQm9C10L3QuNC90LPRgNCw0LTRgdC60LDRjyDQvtCx0Lsu!5e0!3m2!1sru!2sru!4v1774279637787!5m2!1sru!2sru" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h4 class="footer__title">Муррино</h4>
+                    <p>Помогаем пушистым обрести дом с 2000 года</p>
+                    <p class="footer__copyright">ООО. Я БОСС ЦИАН УРАН БИОС ГЫЫЫ.<br>Все права защищены</p>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <a href="#about">О нас</a>
+                    <a href="#pets">Питомцы</a>
+                    <a href="#reviews">Отзывы</a>
+                    <a href="pr3.html">Норильские коты</a>
+                    <a href="devilery.html">Услуги и цены</a>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Соцсети</h4>
+                    <a href="https://t.me/murrinsk">
+                        <img src="Telegram.png" alt="Telegram" style="width: 20px; height: 20px;"> Телеграм
+                    </a>
+                    <a href="https://instagram.com/murrinsk">
+                        <img src="inst.jpg" alt="Instagram" style="width: 20px; height: 20px;"> Instagram
+                    </a>
+                    <a href="https://vk.com/murrinsk">
+                        <img src="vk.png" alt="VKontakte" style="width: 20px; height: 20px;"> vk
+                    </a>
+                    <a href="https://wa.me/79991234567">
+                        <img src="wp.png" alt="WhatsApp" style="width: 20px; height: 20px;"> whatsapp 
+                    </a>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <a href="tel:+79991234567">+7 (666) 666-66-66</a>
+                    <a href="mailto:hello@murrino.ru">hello@murrino.ru</a>
+                    <span>Ежедневно 10:00–20:00</span>
+                </div>
+            </div>
+            <div class="footer__bottom"></div>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.getElementById('burgerBtn');
+        const nav = document.getElementById('navMenu');
+        burger?.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        const track = document.getElementById('reviewsTrack');
+        const prev = document.getElementById('prevBtn');
+        const next = document.getElementById('nextBtn');
+        let currentIndex = 0;
+        const cards = document.querySelectorAll('.testimonial__card');
+        let cardsPerView = window.innerWidth >= 768 ? 2 : 1;
+        
+        function updateCarousel() {
+            if (!track || cards.length === 0) return;
+            const cardWidth = cards[0]?.offsetWidth + 30 || 350;
+            track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        }
+        
+        next?.addEventListener('click', () => {
+            cardsPerView = window.innerWidth >= 768 ? 2 : 1;
+            if (currentIndex < cards.length - cardsPerView) currentIndex++;
+            else currentIndex = 0;
+            updateCarousel();
+        });
+        
+        prev?.addEventListener('click', () => {
+            cardsPerView = window.innerWidth >= 768 ? 2 : 1;
+            if (currentIndex > 0) currentIndex--;
+            else currentIndex = Math.max(0, cards.length - cardsPerView);
+            updateCarousel();
+        });
+        
+        window.addEventListener('resize', () => {
+            cardsPerView = window.innerWidth >= 768 ? 2 : 1;
+            updateCarousel();
+        });
+        
+        setTimeout(updateCarousel, 100);
+
+        const form = document.getElementById('contactForm');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                const checkbox = document.getElementById('personal');
+                if (checkbox && !checkbox.checked) {
+                    e.preventDefault();
+                    alert('Пожалуйста, согласитесь на обработку персональных данных');
+                    return false;
+                }
+                console.log('Форма отправляется на answer.html');
+            });
+        }
+        
+        document.querySelectorAll('.gallery__btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const catName = btn.getAttribute('data-cat') || 'котика';
+                alert(`Вы выбрали ${catName}! Заполните форму, и мы свяжемся с вами 💕`);
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
