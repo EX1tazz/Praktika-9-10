@@ -12,7 +12,7 @@
 
     <header class="header">
         <div class="header__container">
-            <a href="pr3.html" class="header__logo">
+            <a href="index.php" class="header__logo">
                 <img src="jupa.jpeg" alt="Приют Мурринск" class="logo-img" style="height: 150px;">
                 <span class="logo-text"></span>
             </a>
@@ -26,8 +26,8 @@
                 <a href="#pets" class="nav__link">Питомцы</a>
                 <a href="#reviews" class="nav__link">Отзывы</a>
                 <a href="#contact" class="nav__link">Контакты</a>
-                <a href="pr3.html" class="nav__link nav__link--highlight">Норильские коты</a>
-                <a href="devilery.html" class="nav__link">Услуги и цены</a>
+                <a href="index.php" class="nav__link nav__link--highlight">Норильские коты</a>
+                <a href="devilery.php" class="nav__link">Услуги и цены</a>
             </nav>
             
             <a href="#contact" class="header__btn">Забрать кота</a>
@@ -59,8 +59,8 @@
                     <a href="#about" class="nav__link">О нас</a>
                 <a href="#pets" class="nav__link">Питомцы</a>
                 <a href="#reviews" class="nav__link">Отзывы</a>
-                    <a href="pr3.html">Норильские коты</a>
-                    <a href="delivery.html">Услуги и цены</a>
+                    <a href="index.php">Норильские коты</a>
+                    <a href="delivery.php">Услуги и цены</a>
                 </div>
                 <div class="footer__col">
                     <h4 class="footer__title">Соцсети</h4>

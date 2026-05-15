@@ -108,7 +108,7 @@
 
     <header class="header">
         <div class="header__container">
-            <a href="pr4.html" class="header__logo">
+            <a href="index2.php" class="header__logo">
                 <span class="logo-text">Мурринск</span>
             </a>
             
@@ -121,7 +121,7 @@
                 <a href="index.html#pets" class="nav__link">Питомцы</a>
                 <a href="index.html#reviews" class="nav__link">Отзывы</a>
                 <a href="index.html#contact" class="nav__link">Контакты</a>
-                <a href="pr3.html" class="nav__link nav__link--highlight">Норильские коты</a>
+                <a href="index.php" class="nav__link nav__link--highlight">Норильские коты</a>
                 <a href="delivery.html" class="nav__link">Услуги и цены</a>
             </nav>
             
@@ -217,7 +217,7 @@
                  Акция: при выборе двух котиков — доставка бесплатно!*
             </div>
             
-            <a href="pr4.html" class="back-link">← Вернуться на главную</a>
+            <a href="index2.php" class="back-link">← Вернуться на главную</a>
         </div>
     </main>
 
@@ -233,7 +233,7 @@
                     <a href="index.html#about">О нас</a>
                     <a href="index.html#pets">Питомцы</a>
                     <a href="index.html#reviews">Отзывы</a>
-                    <a href="delivery.html">Услуги и цены</a>
+                    <a href="delivery.php">Услуги и цены</a>
                 </div>
                 <div class="footer__col">
                     <h4 class="footer__title">Соцсети</h4>

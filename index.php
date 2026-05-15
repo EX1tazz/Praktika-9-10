@@ -1,25 +1,4 @@
-<!DOCTYPE html>
-<html lang="ru">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Норильские коты</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-    <div class="container">
-        <header>
-            <nav>
-                <a href="#catalog">Каталог</a>
-                <a href="#map">Где нас найти?</a>
-                <a href="#contact">Контактная информация</a>
-                <a href="#so">Наши соцсети</a>
-                <a href="pr4.html" class="pr4-link"> Наш приют "Муррино"</a>  <!-- Новая ссылка на 4-ю практику -->
-            </nav>
-        </header>
-    </div>
+<?php include 'inc/header.php'; ?>
     <section class="banner">
         <div class="content"> Мы онлайн магазин по продаже Норкотиков</div>
     </section>
@@ -42,7 +21,7 @@
             <div class="catalog-grid">
                 <div class="cat-card">
                     <div class="cat-photo">
-                        <img src="XSANAX.jpg" alt="котик">
+                        <img src="foto/XSANAX.jpg" alt="котик">
                     </div>
                     <div class="cat-info">
                         <h3 class="cat-name">Ксаносик</h3>
@@ -52,7 +31,7 @@
 
                 <div class="cat-card">
                     <div class="cat-photo">
-                        <img src="MEF.jpg" alt="Серый котик">
+                        <img src="foto/MEF.jpg" alt="Серый котик">
                     </div>
                     <div class="cat-info">
                         <h3 class="cat-name">Мефик</h3>
@@ -62,7 +41,7 @@
 
                 <div class="cat-card">
                     <div class="cat-photo">
-                        <img src="GERICH.jpg" alt="Черный котик">
+                        <img src="foto/GERICH.jpg" alt="Черный котик">
                     </div>
                     <div class="cat-info">
                         <h3 class="cat-name">Герич</h3>
@@ -186,41 +165,4 @@
          referrerpolicy="no-referrer-when-downgrade"></iframe>
          </div>
 </section>
-<footer id="so">
-    <div class="content">
-        <div class="footer__main">
-            <div class="footer__info">
-                <h4 class="footer-title">Норильские котики</h4>
-                <p class="footer-text">Помогаем пушистым обрести новый дом с 2020 года</p>
-            </div>
-            
-            <div class="footer__social">
-                <h4 class="footer-title">Мы в соцсетях</h4>
-                <div class="social-links">
-                    <a href="#" class="social-link">📱 Telegram</a>
-                    <a href="#" class="social-link">📷 Instagram</a>
-                    <a href="#" class="social-link">📘 VKontakte</a>
-                    <a href="#" class="social-link">📱 WhatsApp</a>
-                </div>
-            </div>
-            
-            <div class="footer__menu">
-                <h4 class="footer-title">Навигация</h4>
-                <nav class="footer-nav">
-                    <a href="#" class="footer-link">Каталог</a>
-                    <a href="#" class="footer-link">Где нас найти?</a>
-                    <a href="#" class="footer-link">Отзывы</a>
-                    <a href="#" class="footer-link">Контактная информация</a>
-                    <a href="pr4.html" class="footer-link"> Приют "Муррино"</a>  <!-- Новая ссылка на 4-ю практику в подвале -->
-                </nav>
-            </div>
-        </div>
-        
-        <div class="footer__add">
-            <p class="footer-add-text">Приходите знакомиться с котиками по адресу: г. Норильск, ул. Пушкина. Дом колотушкина</p>
-            <p class="footer-add-text">Ежедневно с 10:00 до 20:00</p>
-        </div>
-    </div>
-</footer>
-
-</body>
+<?php include 'inc/footer.php'; ?>
