@@ -124,7 +124,7 @@
                 </div>
                 <p class="contact__or">или оставь заявку — мы перезвоним сами</p>
                 
-                <form action="answer.php" method="get" class="contact__form" id="contactForm">
+                <form action="feedback.php" method="post" enctype="multipart/form-data" class="contact__form" id="contactForm">
                     <div class="form__contact">
                         <input type="text" name="user-name" id="user-name" placeholder="Ваше имя" required>
                         <input type="tel" name="tel-number" id="tel-number" placeholder="Номер телефона" title="например, 89041041706" required>
